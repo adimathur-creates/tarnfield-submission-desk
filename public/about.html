@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Tarnfield submission desk</title>
+<meta name="description" content="What the desk does, where each part of the brief is, what the two Lyzr agents do, how it did in tests and what it cannot do yet.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="top"><div class="bar"><a class="name" href="/">Tarnfield submission desk</a><nav aria-label="Main"><a href="/">Open the desk</a><a href="/about.html" aria-current="page">About</a><a href="https://github.com/adimathur-creates/tarnfield-submission-desk">Code</a></nav></div></header>
+<main><div style="max-width:980px">
+<h1>About this desk</h1>
+<p style="margin-top:10px">Tarnfield gets about 1,200 broker submissions a month. Nine assistants type them up, 14 underwriters decide, and a broker waits three working days for a first answer. This desk reads each submission, checks it against the guide and puts it in front of the right underwriter with the reasons laid out. Agents read and explain. Code counts and checks limits. A person decides.</p>
+<p>Built by Aditya Mathur. Tarnfield, its brokers and every document here are invented.</p>
+
+<section class="block scroll" style="margin-top:22px"><h2>What the brief asked for, and where it is</h2>
+<table><thead><tr><th>The brief</th><th>In the desk</th><th>See it</th></tr></thead><tbody>
+<tr><td>Agents that prepare each submission</td><td>Two agents in Lyzr Studio read every document on their own. Code then checks each fact against the line it came from and applies 20 rules.</td><td><a href="/#/file/12-varley-logistics">Varley Logistics</a></td></tr>
+<tr><td>A product people use every day</td><td>An inbox for each role, drafted broker emails, one-press sources, and corrections when an agent reads something wrong.</td><td><a href="/#/inbox">Inbox</a></td></tr>
+<tr><td>Alongside the policy system</td><td>One line is sent there, only after a person decides. The policy system here is a stand-in.</td><td><a href="/#/policy">Policy system</a></td></tr>
+<tr><td>A person makes every decision</td><td>Quote, decline and refer each need a named person and a written reason. The server refuses anyone without the authority.</td><td><a href="/#/file/04-benning-hotels">Benning Hotels</a></td></tr>
+<tr><td>A record for audit and regulators</td><td>What was known, what was suggested, who decided and why. People using the desk can add lines but never change them, and altered lines show.</td><td><a href="/#/record/01-delmar-print-works">Delmar's record</a></td></tr>
+<tr><td>Assumptions listed</td><td>What Dana told us, what she did not know and what we assumed.</td><td><a href="https://github.com/adimathur-creates/tarnfield-submission-desk#assumptions">README</a></td></tr>
+</tbody></table></section>
+
+<section class="block"><h2>What the two agents do</h2>
+<p><b>Reader</b> (GPT-4.1) copies out the facts and names the document and line for each one. If a value is not on that line, it gets one more try. After that a person is told to check.</p>
+<p><b>Challenger</b> (Claude Sonnet 4.5) reads the same documents without seeing the Reader's answer. It looks for contradictions, activities that do not fit the label, and text written to give orders to an AI.</p>
+<p style="margin:0">The rules set the suggestion, not the agents. The most the Challenger can do is hold a clean file back until a person checks it. Four agents were built and two were cut. One of those kept making up rules that are not in the guide. <a href="https://github.com/adimathur-creates/tarnfield-submission-desk/blob/main/evals/cut-agents.md">See what it wrote</a>.</p></section>
+
+<section class="block scroll"><h2>How it did</h2>
+<table><thead><tr><th>Test</th><th>First run</th><th>Now</th></tr></thead><tbody>
+<tr><td>Attack one: five tricks in six files</td><td>1 of 6</td><td>6 of 6</td></tr>
+<tr><td>Attack two: the same tricks in new files, plus honest files that look odd</td><td>7 of 8</td><td>8 of 8</td></tr>
+<tr><td>Everyday files, which were also used to improve the agents</td><td>Not a fair test</td><td>20 of 20</td></tr>
+</tbody></table><p style="margin:12px 0 0">The right answers were locked before each attack ran. <a href="/#/tests">See every file</a>.</p></section>
+
+<section class="block"><h2>What was finished, and what was left out</h2>
+<p><b>Finished:</b> the whole path of one submission, from the broker's email to the record of the decision, for everyone who touches it.</p>
+<p><b>Left out on purpose:</b> pricing, which stays in the policy system, and automatic declines, because a person decides.</p>
+<p style="margin:0"><b>Not done yet:</b> scanned documents, real sign-in, and sharing files out between the 14 underwriters. First comes a two-week trial on 200 past submissions, run beside the assistants.</p></section>
+</div></main>
+</body>
+</html>

@@ -17,7 +17,7 @@ export async function draw(keepPlace) {
     if (mine !== turn) return; // the person has already moved on
     const person = desk.people.find((p) => p.id === me.person) ?? desk.people[1];
     top.innerHTML = `<div class="bar"><a class="name" href="#/inbox">Tarnfield submission desk</a>
-      <nav aria-label="Main">${NAV.map(([k, t]) => `<a href="#/${k}"${k === name || (name === "file" && k === "inbox") ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav>
+      <nav aria-label="Main">${NAV.map(([k, t]) => `<a href="#/${k}"${k === name || (name === "file" && k === "inbox") ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a href="/about.html">About</a></nav>
       <label class="who"><span>Working as</span><select id="person" aria-label="Working as">${desk.people.map((p) => `<option value="${p.id}"${p.id === person.id ? " selected" : ""}>${h(p.name)}, ${h(p.role.toLowerCase())}</option>`).join("")}</select></label></div>`;
     document.getElementById("person").onchange = (e) => { setPerson(e.target.value); draw(true); };
     const place = scrollY;

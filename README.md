@@ -7,6 +7,18 @@ This desk reads each submission, checks it against the guide, and puts it in fro
 **Live:** https://tarnfield-submission-desk.vercel.app
 No account needed. Each visitor gets a private copy of the inbox, so press anything.
 
+## Where each part of the brief is
+
+| The brief asks for | Where |
+|---|---|
+| Agents that prepare each submission | [`agents/`](agents) has their instructions, [`lib/pipeline.js`](lib/pipeline.js) runs them, and [`evals/replies/`](evals/replies) has their replies word for word |
+| A product used every day, alongside the policy system | The live link. The stand-in policy system is [`lib/policy-system.js`](lib/policy-system.js) |
+| A person making every decision | [`lib/authority.js`](lib/authority.js) says who may do what, and [`lib/act.js`](lib/act.js) refuses anything else |
+| A record of the information, the recommendation, who decided and why | [`database/record.sql`](database/record.sql) and the Record page of any file |
+| Assumptions | [Below](#assumptions) |
+
+The same map, with links into the app, is on the [About page](https://tarnfield-submission-desk.vercel.app/about.html).
+
 ## Try it in five minutes
 
 1. As **Joan** (assistant), open Delmar Print Works. A building year is missing. Send the email, then add the broker's reply.
@@ -79,6 +91,12 @@ Four agents were built and two were cut. [Why](evals/cut-agents.md).
 - Protect the record from the owner of the database. Nobody using the app can change a line, and a changed line would show, but Tarnfield should also keep copies somewhere else.
 
 **First step at Tarnfield:** run it beside the assistants on 200 past submissions for two weeks and compare. Do not let it near a live broker until that is done.
+
+## What was finished, and what was left out
+
+Finished: the whole path of one submission, from the broker's email to the record of the decision, for everyone who touches it.
+
+Left out on purpose: pricing, which stays in the policy system, and automatic declines, because a person decides.
 
 ## How AI was used to build this
 
