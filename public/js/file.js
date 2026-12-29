@@ -5,7 +5,7 @@ const BUILT = { frame: "Wood frame", joisted_masonry: "Brick walls, wood roof", 
 const PERSON_CAN_SETTLE = ["R13", "R18", "R19", "R20"];
 const show = (value, as) => (as === "money" ? money(value) : as === "yes" ? (value ? "Yes" : "No") : as === "built" ? BUILT[value] ?? value : as === "day" ? day(value) : as === "open" ? (value ? "Open" : "Closed") : value);
 // A fact is a button. Press it and the line it came from is marked in the document.
-const fact = (f, as, none = "Not in the file") => (f?.value == null ? `<span class="missing">${none}</span>` : f.doc ? `<button class="src" data-doc="${h(f.doc)}" data-line="${h(f.line)}" title="${h(f.doc)}, line ${h(f.line)}">${h(show(f.value, as))}</button>` : h(show(f.value, as)));
+const fact = (f, path, as, none) => (f?.value == null ? `<button class="src missing${none ? " quiet" : ""}" data-path="${path}">${none ?? "Not in the file"}</button>` : `<button class="src" data-path="${path}"${f.doc ? ` data-doc="${h(f.doc)}" data-line="${h(f.line)}" title="${h(f.doc)}, line ${h(f.line)}"` : ""}>${h(show(f.value, as))}</button>${f.corrected_by ? `<span class="rule">Corrected by ${h(f.corrected_by)}</span>` : ""}`);
 const where = (x) => (x.doc && x.line ? ` <button class="src small" data-doc="${h(x.doc)}" data-line="${h(x.line)}">${h(x.doc)}, line ${h(x.line)}</button>` : "");
 
 let action = null, openFor = "";
@@ -32,11 +32,11 @@ export async function file(el, { desk, person, id, draw }) {
       <div id="settle"></div>${level >= 0 && !closed && f.state !== "waiting" ? `<p style="margin:14px 0 0"><button class="btn" data-jump>Go to your decision</button></p>` : ""}</section>
     ${level >= 0 || person.role === "Compliance" ? "" : `<section class="block" id="decide"></section>`}
     ${f.recheck.length ? `<section class="block must"><h2>Check ${f.recheck.length === 1 ? "this" : "these"} yourself</h2><p class="quiet small">The second reader or our own checks found a reason not to trust the paperwork as it stands.</p><ul class="why">${f.recheck.map((r) => `<li>${h(r.what)}${where(r)}</li>`).join("")}</ul></section>` : ""}
-    <section class="block"><h2>What the documents say</h2><p class="quiet small">Press any underlined fact to see the line it came from.</p>
-      <dl class="facts"><dt>Business</dt><dd>${fact(F.insured)}</dd><dt>What they do</dt><dd>${fact(F.industry && { ...F.industry, value: industry })}</dd><dt>Trading since</dt><dd>${fact(F.founded_year)}</dd><dt>Contact</dt><dd>${fact(F.contact)}</dd><dt>Broker</dt><dd>${fact(F.broker)}</dd><dt>Cover starts</dt><dd>${fact(F.start_date, "day")}</dd><dt>Total they stated</dt><dd>${fact(F.stated_total, "money")}</dd></dl>
-      <h3>Locations</h3><div class="scroll"><table><thead><tr><th>Place</th><th>Insured value</th><th>Built</th><th>Rewired</th><th>Construction</th><th>Sprinklers</th></tr></thead><tbody>${(F.locations ?? []).map((l) => `<tr><td>${fact(l.name)}, ${fact(l.state)}</td><td>${fact(l.insured_value, "money")}</td><td>${fact(l.year_built)}</td><td>${fact(l.rewired_year, "", '<span class="quiet">Not given</span>')}</td><td>${fact(l.construction, "built")}</td><td>${fact(l.sprinklered, "yes")}</td></tr>`).join("")}</tbody></table></div>
-      <h3 style="margin-top:20px">Claims</h3>${F.claims_history ? `<p style="margin:6px 0">The claims history is in the name of ${fact(F.claims_history.insured)}, was issued on ${fact(F.claims_history.issued_on, "day")} and covers ${fact(F.claims_history.years_covered)} years. The application states ${fact(F.claims_stated)} ${F.claims_stated?.value === 1 ? "claim" : "claims"}.</p>
-        ${claims.length ? `<div class="scroll"><table><thead><tr><th>Date</th><th>What happened</th><th>Amount</th><th>Status</th></tr></thead><tbody>${claims.map((c) => `<tr><td>${fact(c.date, "day")}</td><td>${fact(c.kind)}</td><td>${fact(c.amount, "money")}</td><td>${fact(c.open, "open")}</td></tr>`).join("")}</tbody></table></div>` : `<p>It lists no claims.</p>`}` : `<p class="missing">No claims history in the file.</p>`}</section>
+    <section class="block"><h2>What the documents say</h2><p class="quiet small">Press any underlined fact to see the line it came from, or to correct it.</p>
+      <dl class="facts"><dt>Business</dt><dd>${fact(F.insured, "insured")}</dd><dt>What they do</dt><dd>${fact(F.industry && { ...F.industry, value: industry }, "industry")}</dd><dt>Trading since</dt><dd>${fact(F.founded_year, "founded_year")}</dd><dt>Contact</dt><dd>${fact(F.contact, "contact")}</dd><dt>Broker</dt><dd>${fact(F.broker, "broker")}</dd><dt>Cover starts</dt><dd>${fact(F.start_date, "start_date", "day")}</dd><dt>Total they stated</dt><dd>${fact(F.stated_total, "stated_total", "money")}</dd></dl>
+      <h3>Locations</h3><div class="scroll"><table><thead><tr><th>Place</th><th>Insured value</th><th>Built</th><th>Rewired</th><th>Construction</th><th>Sprinklers</th></tr></thead><tbody>${(F.locations ?? []).map((l, i) => `<tr><td>${fact(l.name, `locations.${i}.name`)}, ${fact(l.state, `locations.${i}.state`)}</td><td>${fact(l.insured_value, `locations.${i}.insured_value`, "money")}</td><td>${fact(l.year_built, `locations.${i}.year_built`)}</td><td>${fact(l.rewired_year, `locations.${i}.rewired_year`, "", "Not given")}</td><td>${fact(l.construction, `locations.${i}.construction`, "built")}</td><td>${fact(l.sprinklered, `locations.${i}.sprinklered`, "yes")}</td></tr>`).join("")}</tbody></table></div>
+      <h3 style="margin-top:20px">Claims</h3>${F.claims_history ? `<p style="margin:6px 0">The claims history is in the name of ${fact(F.claims_history.insured, "claims_history.insured")}, was issued on ${fact(F.claims_history.issued_on, "claims_history.issued_on", "day")} and covers ${fact(F.claims_history.years_covered, "claims_history.years_covered")} years. The application states ${fact(F.claims_stated, "claims_stated")} ${F.claims_stated?.value === 1 ? "claim" : "claims"}.</p>
+        ${claims.length ? `<div class="scroll"><table><thead><tr><th>Date</th><th>What happened</th><th>Amount</th><th>Status</th></tr></thead><tbody>${claims.map((c, i) => `<tr><td>${fact(c.date, `claims_history.claims.${i}.date`, "day")}</td><td>${fact(c.kind, `claims_history.claims.${i}.kind`)}</td><td>${fact(c.amount, `claims_history.claims.${i}.amount`, "money")}</td><td>${fact(c.open, `claims_history.claims.${i}.open`, "open")}</td></tr>`).join("")}</tbody></table></div>` : `<p>It lists no claims.</p>`}` : `<p class="missing">No claims history in the file.</p>`}</section>
     ${f.concerns.length ? `<section class="block"><h2>The second reader also noticed</h2><p class="quiet small">Written by an AI agent that read the same documents on its own. Useful questions, not rules. They do not change the suggestion.</p><ul class="why">${f.concerns.map((c) => `<li>${h(c.what)}${where(c)}<span class="rule">${h(c.why)}</span></li>`).join("")}</ul></section>` : ""}
     ${level >= 0 || person.role === "Compliance" ? `<section class="block" id="decide"></section>` : ""}
     <section class="block"><h2>What has happened so far</h2><ul class="past"><li><time>${day(f.receivedOn)}</time><br>Received from ${h(F.broker?.value)}. ${plural(f.arrivedWith, "document")}, read by two agents.</li>
@@ -45,7 +45,7 @@ export async function file(el, { desk, person, id, draw }) {
       <p class="quiet small" style="margin:10px 0 0">${f.readBy.how === "live" ? `Read live on ${when(f.readBy.at)}.` : `This sample shows the agents' real replies, saved when we ran them on ${day(f.readBy.at)}.`}</p></section>
   </div>
   <aside class="docs" aria-label="Documents"><div class="names" role="tablist">${Object.keys(f.docs).map((n) => `<button role="tab" data-tab="${h(n)}">${h(n)}</button>`).join("")}<button class="closer" data-close>Close</button></div><ol class="lines" tabindex="0"></ol>
-    <div class="foot small" id="original"></div></aside></div>`;
+    <div class="foot small" id="correct" hidden></div><div class="foot small" id="original"></div></aside></div>`;
 
   // The document pane
   const lines = el.querySelector(".lines"), pane = el.querySelector(".docs");
@@ -60,6 +60,19 @@ export async function file(el, { desk, person, id, draw }) {
   };
   const first = f.recheck[0]?.doc ? f.recheck[0] : { doc: ["broker-reply.txt", "email.txt"].find((n) => f.docs[n]) ?? Object.keys(f.docs)[0] };
   openDoc(first.doc, first.line);
+
+  const why = (label) => `<label for="reason">${h(label)}</label><textarea id="reason" name="reason" rows="3" required minlength="10"></textarea>`;
+
+  // Correcting a fact
+  const LISTS = { industry: Object.entries({ ...desk.guide.industries.accept, ...desk.guide.industries.refer, ...desk.guide.industries.decline }), construction: Object.entries(BUILT), sprinklered: [["yes", "Yes"], ["no", "No"]], open: [["yes", "Open"], ["no", "Closed"]] };
+  const correcting = (path, open) => {
+    const spot = el.querySelector("#correct"), node = path.split(".").reduce((n, k) => n?.[k], F), key = path.split(".").at(-1), v = node?.value;
+    spot.hidden = closed || person.role === "Compliance"; if (spot.hidden) return;
+    if (!open) return (spot.innerHTML = `${v == null ? "The agents did not find this." : "Read it differently?"} <button class="link" data-correct="${h(path)}">${v == null ? "Add it" : "Correct it"}</button>`);
+    const now = v === true ? "yes" : v === false ? "no" : v ?? "";
+    spot.innerHTML = `<form data-act="correct" data-field="${h(path)}"><label for="value" style="margin-top:2px">The right value</label>${LISTS[key] ? `<select id="value" name="value" style="width:100%;padding:8px">${LISTS[key].map(([k, t]) => `<option value="${h(k)}"${k === now ? " selected" : ""}>${h(t)}</option>`).join("")}</select>` : `<input type="text" id="value" name="value" value="${h(now)}">`}${why("How do you know?")}<div class="row"><button class="btn main">Save the correction</button></div><p class="quiet" style="margin:8px 0 0">Both values stay on the record. Whoever decides will be asked to look at the change.</p><p class="bad" role="alert"></p></form>`;
+    spot.querySelector("input, select").focus();
+  };
 
   // The decision
   const box = el.querySelector("#decide");
@@ -90,7 +103,6 @@ export async function file(el, { desk, person, id, draw }) {
     };
     box.innerHTML = `<h2>${level < 0 ? "Ask the broker" : `Your decision, ${h(person.name.split(" ")[0])}`}</h2>${level < 0 ? "" : `<div class="choices">${all.map((a) => `<button data-pick="${a}" aria-pressed="${action === a}"${can[a] ? " disabled" : ""}>${names[a]}${can[a] ? `<small>${h(can[a])}</small>` : ""}</button>`).join("")}</div>`}${action && !can[action] ? forms[action] : level < 0 ? "" : `<p class="quiet small" style="margin:10px 0 0">Nothing happens until you choose, give a reason and confirm.</p>`}<p class="bad" role="alert"></p>`;
   };
-  const why = (label) => `<label for="reason">${h(label)}</label><textarea id="reason" name="reason" rows="3" required minlength="10"></textarea>`;
   deciding();
 
   const attempt = async (button, work, message, target = box.querySelector(".bad")) => {
@@ -98,11 +110,12 @@ export async function file(el, { desk, person, id, draw }) {
     try { await work(); return true; }
     catch (e) { if (button) { button.disabled = false; button.textContent = old; } if (target) target.textContent = e.message + "."; else say(e.message); return false; }
   };
-  const SAID = { quote: "Decision saved and sent to the policy system", decline: "Decision saved and sent to the policy system", refer: "Referred", ask: "Email marked as sent", reopen: "Reopened", settle: "Marked as answered" };
+  const SAID = { quote: "Decision saved and sent to the policy system", decline: "Decision saved and sent to the policy system", refer: "Referred", ask: "Email marked as sent", reopen: "Reopened", settle: "Marked as answered", correct: "Corrected. The rules ran again" };
 
   el.onclick = async (e) => {
-    const t = e.target, src = t.closest("[data-doc]"), tab = t.closest("[data-tab]"), pick = t.closest("[data-pick]"), settle = t.closest("[data-settle]");
-    if (src) { el.querySelectorAll(".src.on").forEach((x) => x.classList.remove("on")); src.classList.add("on"); pane.classList.add("show"); openDoc(src.dataset.doc, Number(src.dataset.line)); }
+    const t = e.target, src = t.closest("[data-doc], [data-path]"), fix = t.closest("[data-correct]"), tab = t.closest("[data-tab]"), pick = t.closest("[data-pick]"), settle = t.closest("[data-settle]");
+    if (src) { el.querySelectorAll(".src.on").forEach((x) => x.classList.remove("on")); src.classList.add("on"); pane.classList.add("show"); if (src.dataset.doc) openDoc(src.dataset.doc, Number(src.dataset.line)); el.querySelector("#correct").hidden = true; if (src.dataset.path) correcting(src.dataset.path); }
+    else if (fix) correcting(fix.dataset.correct, true);
     else if (tab) openDoc(tab.dataset.tab);
     else if (t.closest("[data-jump]")) box.scrollIntoView({ block: "start" });
     else if (t.closest("[data-close]")) pane.classList.remove("show");
@@ -119,7 +132,7 @@ export async function file(el, { desk, person, id, draw }) {
   el.onsubmit = async (e) => {
     e.preventDefault();
     const form = e.target, data = new FormData(form), act = form.dataset.act;
-    const ok = await attempt(form.querySelector(".btn"), () => send("act", { id, action: act, stamp: f.stamp, reason: data.get("reason"), subject: data.get("subject"), message: data.get("message"), item: form.dataset.item, checked: data.getAll("checked").map(Number) }), "Saving", form.querySelector(".bad") ?? box.querySelector(".bad"));
+    const ok = await attempt(form.querySelector(".btn"), () => send("act", { id, action: act, stamp: f.stamp, reason: data.get("reason"), subject: data.get("subject"), message: data.get("message"), item: form.dataset.item, path: form.dataset.field, value: data.get("value"), checked: data.getAll("checked").map(Number) }), "Saving", form.querySelector(".bad") ?? box.querySelector(".bad"));
     if (ok) { action = null; say(SAID[act]); draw(true); }
   };
 }

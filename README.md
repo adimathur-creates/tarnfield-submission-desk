@@ -23,9 +23,10 @@ Agents read and explain. Code counts and checks limits. A person decides.
 2. Two agents in Lyzr Studio read the same lines without seeing each other's answer. The **Reader** (GPT-4.1) copies out the facts and names a line for each. The **Challenger** (Claude Sonnet 4.5) looks for contradictions and anything that does not fit. They run on different companies' models so they are less likely to miss the same thing.
 3. Code checks that every fact really is on the line it points to. If not, the Reader gets one more try. After that, a person is told to check.
 4. Code applies 20 rules: limits, dates, totals, states, claims, related files. The rules set the suggestion, so the same file always gets the same one.
-5. If something is missing, a template drafts the email and an assistant sends it.
-6. The underwriter quotes, declines or refers, with a reason. The server refuses anyone without the authority, whatever the screen shows.
-7. Only then does one line go to the policy system.
+5. If an agent read something wrong, a person corrects it. Both values stay on the record, the rules run again, and whoever decides has to look at the change.
+6. If something is missing, a template drafts the email and an assistant sends it.
+7. The underwriter quotes, declines or refers, with a reason. The server refuses anyone without the authority, whatever the screen shows.
+8. Only then does one line go to the policy system.
 
 Four agents were built and two were cut. [Why](evals/cut-agents.md).
 
@@ -66,10 +67,11 @@ Four agents were built and two were cut. [Why](evals/cut-agents.md).
 - The right answers were written down and locked before each attack ran (`evals/*.sha256`). The first replies are kept in `evals/`.
 - The Reader got 772 of 775 facts right. None of the three misses changed a suggestion.
 - Take the 20 of 20 with care. The agents' instructions were improved on those same files.
-- 33 automatic tests cover the rules, the limits and direct attempts to get around them.
+- 34 automatic tests cover the rules, the limits and direct attempts to get around them.
 
 ## What it does not do yet
 
+- Share files out between the 14 underwriters. Everyone at one level sees the same list, and the desk stops two people deciding the same file.
 - Read scanned documents. It says so and stops.
 - Prove itself on real paperwork. All 34 files are invented, and the attacks and the fixes had the same author.
 - See a split business before its second half arrives. When it does, both files change.

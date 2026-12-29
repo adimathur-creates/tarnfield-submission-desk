@@ -8,7 +8,7 @@ export const when = (iso) => new Date(iso).toLocaleString("en-US", { day: "numer
 export const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
 export const SAY = { quote: "Quote", refer: "Refer", decline: "Decline", ask_broker: "Ask broker", check: "Check first" };
 export const tag = (s) => `<span class="tag ${h(s)}">${SAY[s] ?? h(s)}</span>`;
-export const DID = { added: "added this submission", reread: "ran the agents again", asked_broker: "emailed the broker", broker_replied: "added the broker's reply", settled: "marked an item as answered", referred: "referred it", quoted: "decided to quote", declined: "declined it", reopened: "reopened it", sent_to_policy_system: "sent the decision to the policy system" };
+export const DID = { added: "added this submission", reread: "ran the agents again", asked_broker: "emailed the broker", broker_replied: "added the broker's reply", corrected: "corrected a fact", settled: "marked an item as answered", referred: "referred it", quoted: "decided to quote", declined: "declined it", reopened: "reopened it", sent_to_policy_system: "sent the decision to the policy system" };
 
 const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
 const fromLink = new URLSearchParams(location.search).get("desk");

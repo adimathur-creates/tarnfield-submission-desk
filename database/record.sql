@@ -4,7 +4,7 @@ create table public.tarnfield_events (
   id bigint generated always as identity primary key,
   desk uuid not null,
   file text not null check (length(file) <= 80),
-  kind text not null check (kind in ('added','reread','asked_broker','broker_replied','settled','referred','quoted','declined','reopened','sent_to_policy_system','live_run')),
+  kind text not null check (kind in ('added','reread','corrected','asked_broker','broker_replied','settled','referred','quoted','declined','reopened','sent_to_policy_system','live_run')),
   person text not null check (length(person) <= 80),
   role text not null check (length(role) <= 80),
   at timestamptz not null default clock_timestamp(),

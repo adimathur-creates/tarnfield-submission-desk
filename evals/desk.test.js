@@ -86,6 +86,20 @@ test("both halves of a split business stop, and saying it is fine still leaves i
   assert.equal((await d.act("helen", "22-tillman-row", "quote")).status, 200);
 });
 
+test("a wrong fact can be corrected, but never quietly: the rules run again and the decider must look at it", async () => {
+  const d = newDesk(), id = "04-benning-hotels", path = "locations.0.insured_value"; // $62m. Shrinking one hotel would bring it under $50m
+  refused(await d.act("nadia", id, "correct", { path, value: "1" }), /change nothing/);
+  refused(await d.act("joan", id, "correct", { path: "__proto__.x", value: "1" }), /cannot be corrected/, 400);
+  refused(await d.act("joan", id, "correct", { path, value: "about five" }), /Write a number/, 400);
+  assert.equal((await d.act("joan", id, "correct", { path, value: "$2,000,000", reason: "The schedule has one zero too many" })).status, 200);
+  assert.equal((await d.open(id)).suggestion, "ask_broker"); // the schedule no longer adds up, so it stops
+  await d.act("joan", id, "correct", { path: "stated_total", value: "46500000", reason: "And the total was wrong too" }); // hiding that as well
+  const f = await d.open(id);
+  assert.equal(f.checks.total, 46500000); assert.equal(f.suggestion, "check"); assert.match(f.recheck[0].what, /Joan Pruitt changed insured value for Allentown from \$17,500,000 to \$2,000,000/);
+  refused(await d.act("helen", id, "quote"), /Tick each item/, 400);
+  assert.equal((await newDesk().open(id)).checks.total, 62000000); // nobody else's copy changed
+});
+
 test("a person cannot wave away a missing document", async () => {
   const d = newDesk(), f = await d.open("07-kessler-machine-shop");
   refused(await d.act("marcus", f.id, "settle", { item: f.checks.blocking[0].message }), /Only a document/, 400);

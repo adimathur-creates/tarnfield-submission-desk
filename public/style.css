@@ -67,7 +67,8 @@ th, td { padding: 9px 12px; border-bottom: 1px solid var(--rule); vertical-align
 .must { border-left: 6px solid var(--check); }
 .src { background: none; border: 0; border-bottom: 2px solid var(--mark); padding: 0 1px; cursor: pointer; text-align: left; line-height: 1.35; }
 .src:hover, .src.on { background: var(--mark); }
-.missing { color: var(--decline); }
+.missing { color: var(--decline); } .src.missing { border-color: transparent; } .src.missing.quiet { color: var(--soft); } .src.missing:hover, .src.missing.on { border-color: var(--mark); }
+#correct { max-height: 46vh; overflow: auto; background: #f7faf8; } #correct[hidden] { display: none; }
 dl.facts { display: grid; grid-template-columns: 180px 1fr; gap: 7px 14px; margin: 0 0 18px; } dl.facts dt { color: var(--soft); } dl.facts dd { margin: 0; }
 .scroll { overflow-x: auto; } .scroll table { font-stretch: 92%; font-size: 15px; } .scroll th, .scroll td { padding: 8px 9px 8px 0; }
 .docs { position: sticky; top: 14px; max-height: calc(100vh - 28px); display: flex; flex-direction: column; background: var(--paper); box-shadow: 0 1px 0 var(--rule), 6px 6px 0 -1px #cfd9d3; }
