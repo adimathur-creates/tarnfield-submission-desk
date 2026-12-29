@@ -4,7 +4,7 @@ Tarnfield gets about 1,200 broker submissions a month in one shared inbox. Nine 
 
 This desk reads each submission, checks it against the guide, and puts it in front of the right underwriter with the reasons laid out. A person decides every one.
 
-**Live:** LIVE_LINK
+**Live:** https://tarnfield-submission-desk.vercel.app
 No account needed. Each visitor gets a private copy of the inbox, so press anything.
 
 ## Try it in five minutes
