@@ -1,0 +1,19 @@
+{
+  "name": "tarnfield-submission-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "inbox": "node scripts/make-inbox.js",
+    "dev": "STORE=memory node scripts/dev.js",
+    "test": "node --test evals/*.test.js",
+    "score": "node evals/run-agents.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "unpdf": "^1.0.0"
+  }
+}

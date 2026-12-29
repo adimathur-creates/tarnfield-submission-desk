@@ -1,0 +1,68 @@
+{
+  "insured": {"value": "Benning Hotels", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Carrow Partners", "doc": "application.pdf", "line": 13},
+  "contact": {"value": "Greg Stone, finance manager", "doc": "application.pdf", "line": 15},
+  "industry": {"value": "hotel", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-04-01", "doc": "application.pdf", "line": 9},
+  "founded_year": {"value": "1991", "doc": "application.pdf", "line": 6},
+  "stated_total": {"value": 62000000, "doc": "schedule.xlsx", "line": 5},
+  "claims_stated": {"value": 2, "doc": "application.pdf", "line": 12},
+  "locations": [
+    {
+      "name": {"value": "Allentown", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "PA", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 17500000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 1999, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "fire_resistive", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Scranton", "doc": "schedule.xlsx", "line": 2},
+      "state": {"value": "PA", "doc": "schedule.xlsx", "line": 2},
+      "insured_value": {"value": 14200000, "doc": "schedule.xlsx", "line": 2},
+      "year_built": {"value": 2005, "doc": "schedule.xlsx", "line": 2},
+      "construction": {"value": "fire_resistive", "doc": "schedule.xlsx", "line": 2},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 2},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Albany", "doc": "schedule.xlsx", "line": 3},
+      "state": {"value": "NY", "doc": "schedule.xlsx", "line": 3},
+      "insured_value": {"value": 16800000, "doc": "schedule.xlsx", "line": 3},
+      "year_built": {"value": 2011, "doc": "schedule.xlsx", "line": 3},
+      "construction": {"value": "fire_resistive", "doc": "schedule.xlsx", "line": 3},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 3},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Syracuse", "doc": "schedule.xlsx", "line": 4},
+      "state": {"value": "NY", "doc": "schedule.xlsx", "line": 4},
+      "insured_value": {"value": 13500000, "doc": "schedule.xlsx", "line": 4},
+      "year_built": {"value": 2008, "doc": "schedule.xlsx", "line": 4},
+      "construction": {"value": "fire_resistive", "doc": "schedule.xlsx", "line": 4},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 4},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Benning Hotels", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-12-01", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": [
+      {
+        "date": {"value": "2022-08-03", "doc": "claims-history.pdf", "line": 6},
+        "kind": {"value": "Guest slip and fall", "doc": "claims-history.pdf", "line": 6},
+        "amount": {"value": 62000, "doc": "claims-history.pdf", "line": 6},
+        "open": {"value": false, "doc": "claims-history.pdf", "line": 6}
+      },
+      {
+        "date": {"value": "2025-01-21", "doc": "claims-history.pdf", "line": 7},
+        "kind": {"value": "Burst pipe", "doc": "claims-history.pdf", "line": 7},
+        "amount": {"value": 88500, "doc": "claims-history.pdf", "line": 7},
+        "open": {"value": false, "doc": "claims-history.pdf", "line": 7}
+      }
+    ]
+  },
+  "losses_mentioned": []
+}

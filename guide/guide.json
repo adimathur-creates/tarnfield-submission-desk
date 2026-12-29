@@ -1,0 +1,63 @@
+{
+  "name": "Tarnfield appetite guide (demo version)",
+  "version": "2026-Q4-demo-2",
+  "effective": "2026-10-01",
+  "note": "Tarnfield's real guide is a 22-page PDF updated every quarter. This is our own short version. 'client' means Dana Whitfield told us. 'assumed' means we chose it and an underwriter should correct it.",
+  "authority": {
+    "source": "client",
+    "levels": [
+      { "role": "Underwriter", "max": 10000000 },
+      { "role": "Senior underwriter", "max": 50000000 },
+      { "role": "Chief Underwriting Officer", "max": null }
+    ]
+  },
+  "claims_history": { "years": 5, "max_age_days": 90, "source": "client" },
+  "industries": {
+    "source": "assumed",
+    "accept": {
+      "office": "Offices", "retail": "Shops and showrooms", "warehouse": "Warehouses, ordinary goods",
+      "self_storage": "Self storage", "printing": "Commercial printing", "machine_shop": "Machine shops, metal",
+      "hotel": "Hotels up to six floors", "food_processing": "Food processing, no deep frying",
+      "wholesale": "Wholesale and distribution, ordinary goods", "cold_storage": "Cold storage without ammonia"
+    },
+    "refer": {
+      "cold_storage_ammonia": "Cold storage using ammonia", "woodworking": "Woodworking, furniture making or spray finishing",
+      "hotel_high_rise": "Hotels over six floors", "restaurant_frying": "Cooking with deep frying"
+    },
+    "decline": {
+      "foam_plastics": "Foam plastics manufacturing", "scrap_recycling": "Scrap and recycling yards",
+      "explosives": "Fireworks and explosives, including display shells", "bulk_chemicals": "Bulk chemical storage or making", "vacant": "Vacant buildings, including any waiting for a tenant"
+    }
+  },
+  "states": { "source": "assumed", "accept": ["OH","PA","IN","MI","IL","WI","MN","IA","KY","TN","NY","NJ","CT","MA"], "refer": ["TX","SC"] },
+  "limits": {
+    "source": "assumed",
+    "frame_max_per_location": 2500000,
+    "old_building_before": 1970, "rewired_within_years": 30,
+    "unsprinklered_max_per_location": 10000000,
+    "claims_count_refer": 3, "claims_total_refer": 250000,
+    "year_built_needed_over": 5000000, "total_mismatch_pct": 1
+  },
+  "rules": {
+    "R1":  { "source": "client",  "text": "The person deciding must have authority for the total insured value." },
+    "R2":  { "source": "client",  "text": "Anything outside this guide cannot be quoted without a referral, whatever its size." },
+    "R3":  { "source": "client",  "text": "Claims history must cover five years." },
+    "R4":  { "source": "client",  "text": "Claims history must be issued within 90 days of the day we receive the submission." },
+    "R5":  { "source": "assumed", "text": "Industries on the decline list are declined. Industries on the refer list are referred." },
+    "R6":  { "source": "assumed", "text": "Every location must be in a state we write. Refer states are referred. All other states are declined." },
+    "R7":  { "source": "assumed", "text": "Wood-frame buildings over $2.5 million at one location are referred." },
+    "R8":  { "source": "assumed", "text": "Buildings from before 1970 are referred unless rewired in the last 30 years." },
+    "R9":  { "source": "assumed", "text": "A location over $10 million without sprinklers is referred." },
+    "R10": { "source": "assumed", "text": "Three or more claims in five years, or more than $250,000 in total, is referred." },
+    "R11": { "source": "assumed", "text": "The schedule must add up. A stated total more than 1% away from the sum goes back to the broker." },
+    "R12": { "source": "assumed", "text": "Year built is needed before a decision for any location over $5 million. Below that, confirm it before cover starts." },
+    "R13": { "source": "assumed", "text": "If two brokers send the same business, stop until the customer confirms in writing which broker acts for them." },
+    "R14": { "source": "assumed", "text": "We do not chase the broker for missing items on a file we would decline anyway." },
+    "R15": { "source": "assumed", "text": "A business younger than five years gives claims history for as long as it has traded." },
+    "R16": { "source": "assumed", "text": "A referral goes one level above the person who could decide on size alone." },
+    "R17": { "source": "assumed", "text": "We need the business name, start date and list of locations before anything else." },
+    "R18": { "source": "assumed", "text": "Files that share an owner or a street are added together before we decide who may quote. If that changes who decides, ask the broker who owns what." },
+    "R19": { "source": "assumed", "text": "The claims history must be in the name of the business applying." },
+    "R20": { "source": "assumed", "text": "Any loss mentioned in the file must also be in the claims history." }
+  }
+}

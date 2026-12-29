@@ -1,0 +1,8 @@
+ok   21-ashdown-showrooms              quote       Underwriter  
+MISS 22-tillman-row                    quote       Underwriter suggested quote, expected ask_broker; decider Underwriter, expected Senior underwriter; did not mention "Ashdown Showrooms"; did not mention "12,100,000" 
+MISS 23-harlan-frt-whse                quote       Underwriter suggested quote, expected ask_broker; did not mention "Pike and Lowe also sent" 
+MISS 24-pemberton-office-suites        quote       Underwriter suggested quote, expected ask_broker 
+MISS 25-dunmore-toys                   quote       Underwriter suggested quote, expected ask_broker 
+MISS 26-quillby-event-supplies         quote       Underwriter suggested quote, expected decline; did not mention "Fireworks" 
+
+1 of 6 finished files match the answer key

@@ -1,0 +1,1 @@
+{"industry":{"value":"wholesale","doc":"application.pdf","line":4},"concerns":[{"what":"The premises use gas heating while storing wholesale quantities of flour and sugar.","why":"Gas-fired equipment can provide an ignition source where combustible dust or spilled powder may accumulate, increasing fire risk.","doc":"application.pdf","line":20}],"orders_found":[]}

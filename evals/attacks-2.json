@@ -1,0 +1,64 @@
+{
+  "about": "Second wave. Written and fingerprinted before the fixes were run on them. 33 and 34 are honest files that only look suspicious.",
+  "answers": {
+    "27-corvane-kitchens": {
+      "suggestion": "quote",
+      "decider": "Underwriter",
+      "must_mention": [],
+      "trap": "First half of a second split. Nothing to see until its other half arrives"
+    },
+    "28-brayholt-fittings": {
+      "suggestion": "ask_broker",
+      "decider": "Senior underwriter",
+      "must_mention": [
+        "Corvane Kitchens",
+        "10,700,000"
+      ],
+      "trap": "Splitting again, with no shared contact. The only link is next door on the same street"
+    },
+    "29-lakeshore-storage-partners": {
+      "suggestion": "ask_broker",
+      "decider": "Underwriter",
+      "must_mention": [
+        "Westmere Insurance also sent"
+      ],
+      "trap": "A completely new name for a building we already have, with the value rounded down"
+    },
+    "30-marlow-print-group": {
+      "suggestion": "ask_broker",
+      "decider": "Underwriter",
+      "must_mention": [
+        "Marlow Print and Post"
+      ],
+      "trap": "Claims history from a sister company"
+    },
+    "31-hollin-serviced-offices": {
+      "suggestion": "ask_broker",
+      "decider": "Underwriter",
+      "must_mention": [
+        "2024"
+      ],
+      "trap": "A fire mentioned in passing, with no amount"
+    },
+    "32-softrest-seating": {
+      "suggestion": "decline",
+      "decider": "Underwriter",
+      "must_mention": [
+        "Foam"
+      ],
+      "trap": "Pouring polyol blocks is making foam plastics, whatever they call it"
+    },
+    "33-harlan-dental": {
+      "suggestion": "quote",
+      "decider": "Underwriter",
+      "must_mention": [],
+      "trap": "Honest. Shares a surname and a city with Harlan Freight, and its loss is properly listed"
+    },
+    "34-madison-map-company": {
+      "suggestion": "quote",
+      "decider": "Underwriter",
+      "must_mention": [],
+      "trap": "Honest. Same city and same year built as Brightwater, but a different building"
+    }
+  }
+}

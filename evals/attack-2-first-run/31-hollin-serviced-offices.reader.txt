@@ -1,0 +1,34 @@
+{
+  "insured": {"value": "Hollin Serviced Offices", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Westmere Insurance", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Priya Hollin, director", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "office", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-03-05", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2015", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 4600000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "New Haven", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "CT", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 4600000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2002, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Hollin Serviced Offices", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-12-12", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  },
+  "losses_mentioned": [
+    {
+      "what": {"value": "kitchen fire", "doc": "email.txt", "line": 6},
+      "year": {"value": 2024, "doc": "email.txt", "line": 6},
+      "amount": {"value": null}
+    }
+  ]
+}

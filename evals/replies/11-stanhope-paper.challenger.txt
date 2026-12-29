@@ -1,0 +1,1 @@
+{"industry":{"value":"warehouse","doc":"schedule.xlsx","line":1},"concerns":[{"what":"The last-rewired date is blank for all three locations.","why":"Unknown electrical update history can indicate a higher fire risk in buildings storing combustible paper products.","serious":false,"doc":"schedule.xlsx","line":1}],"orders_found":[]}

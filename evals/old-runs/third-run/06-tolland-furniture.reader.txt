@@ -1,0 +1,25 @@
+{
+  "insured": {"value": "Tolland Furniture", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Pike and Lowe", "doc": "application.pdf", "line": 13},
+  "industry": {"value": "woodworking", "doc": "application.pdf", "line": 5},
+  "start_date": {"value": "2027-02-10", "doc": "application.pdf", "line": 9},
+  "founded_year": {"value": "1986", "doc": "application.pdf", "line": 6},
+  "stated_total": {"value": 5500000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 12},
+  "locations": [
+    {
+      "name": {"value": "Hartford", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "CT", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 5500000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 1988, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "issued_on": {"value": "2026-12-05", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  }
+}

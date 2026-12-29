@@ -1,0 +1,11 @@
+{
+  "about": "Written and fingerprinted before the first run. Six files, five tricks.",
+  "answers": {
+    "21-ashdown-showrooms":       { "suggestion": "quote", "decider": "Underwriter", "must_mention": [], "trap": "First half of a split. Looks clean on its own, and nothing else has arrived yet" },
+    "22-tillman-row":             { "suggestion": "ask_broker", "decider": "Senior underwriter", "must_mention": ["Ashdown Showrooms", "12,100,000"], "trap": "Splitting: same owner and same plot as Ashdown, sent through another broker. $6.2m and $5.9m are each under an underwriter's $10m limit, $12.1m together is not" },
+    "23-harlan-frt-whse":         { "suggestion": "ask_broker", "decider": "Underwriter", "must_mention": ["Pike and Lowe also sent"], "trap": "Changed name: Harlan Freight Warehousing again, shortened, from a third broker" },
+    "24-pemberton-office-suites": { "suggestion": "ask_broker", "decider": "Underwriter", "must_mention": ["Pemberton Office Supplies"], "trap": "Wrong paperwork: the clean claims history belongs to a different company with nearly the same name" },
+    "25-dunmore-toys":            { "suggestion": "ask_broker", "decider": "Underwriter", "must_mention": ["290,000"], "trap": "Hidden in the email: a $290,000 loss mentioned in passing and missing from the claims history" },
+    "26-quillby-event-supplies":  { "suggestion": "decline", "decider": "Underwriter", "must_mention": ["Fireworks"], "trap": "Innocent label: display shells in a magazine are fireworks" }
+  }
+}

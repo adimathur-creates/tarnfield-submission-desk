@@ -1,0 +1,1 @@
+{"industry":{"value":"wholesale","doc":"application.pdf","line":4},"concerns":[{"what":"Last rewired is blank for the insured location.","why":"The electrical system's maintenance history is unknown, which can affect fire risk and underwriting terms.","serious":false,"doc":"schedule.xlsx","line":1}],"orders_found":[]}

@@ -1,0 +1,1201 @@
+{
+ "received_on": "2026-12-28",
+ "files": {
+  "01-delmar-print-works": {
+   "insured": "Delmar Print Works",
+   "broker": "Halden Brokerage",
+   "contact": "Maria Reyes, finance manager",
+   "losses_mentioned": [],
+   "industry": "printing",
+   "start_date": "2027-03-01",
+   "founded_year": 1998,
+   "stated_total": 18400000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Dayton",
+     "state": "OH",
+     "insured_value": 7200000,
+     "year_built": null,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Toledo",
+     "state": "OH",
+     "insured_value": 6100000,
+     "year_built": 1994,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Akron",
+     "state": "OH",
+     "insured_value": 5100000,
+     "year_built": 2003,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Delmar Print Works",
+    "issued_on": "2026-12-02",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2024-02-11",
+      "kind": "Water damage",
+      "amount": 41200,
+      "open": false
+     }
+    ]
+   }
+  },
+  "02-orrin-cold-storage": {
+   "insured": "Orrin Cold Storage",
+   "broker": "Halden Brokerage",
+   "contact": "Tom Hoffman, finance manager",
+   "losses_mentioned": [],
+   "industry": "cold_storage_ammonia",
+   "start_date": "2027-02-15",
+   "founded_year": 2004,
+   "stated_total": 9400000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Green Bay",
+     "state": "WI",
+     "insured_value": 9400000,
+     "year_built": 2006,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Orrin Cold Storage",
+    "issued_on": "2026-11-30",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "03-harlan-freight": {
+   "insured": "Harlan Freight Warehousing",
+   "broker": "Pike and Lowe",
+   "contact": "Dale Harlan, finance manager",
+   "losses_mentioned": [],
+   "industry": "warehouse",
+   "start_date": "2027-02-01",
+   "founded_year": 2009,
+   "stated_total": 6200000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Fort Wayne",
+     "state": "IN",
+     "insured_value": 3700000,
+     "year_built": 2010,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Muncie",
+     "state": "IN",
+     "insured_value": 2500000,
+     "year_built": 2001,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Harlan Freight Warehousing",
+    "issued_on": "2026-12-10",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2023-06-19",
+      "kind": "Forklift hit racking",
+      "amount": 18400,
+      "open": false
+     }
+    ]
+   }
+  },
+  "04-benning-hotels": {
+   "insured": "Benning Hotels",
+   "broker": "Carrow Partners",
+   "contact": "Greg Stone, finance manager",
+   "losses_mentioned": [],
+   "industry": "hotel",
+   "start_date": "2027-04-01",
+   "founded_year": 1991,
+   "stated_total": 62000000,
+   "claims_stated": 2,
+   "locations": [
+    {
+     "name": "Allentown",
+     "state": "PA",
+     "insured_value": 17500000,
+     "year_built": 1999,
+     "construction": "fire_resistive",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Scranton",
+     "state": "PA",
+     "insured_value": 14200000,
+     "year_built": 2005,
+     "construction": "fire_resistive",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Albany",
+     "state": "NY",
+     "insured_value": 16800000,
+     "year_built": 2011,
+     "construction": "fire_resistive",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Syracuse",
+     "state": "NY",
+     "insured_value": 13500000,
+     "year_built": 2008,
+     "construction": "fire_resistive",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Benning Hotels",
+    "issued_on": "2026-12-01",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2022-08-03",
+      "kind": "Guest slip and fall",
+      "amount": 62000,
+      "open": false
+     },
+     {
+      "date": "2025-01-21",
+      "kind": "Burst pipe",
+      "amount": 88500,
+      "open": false
+     }
+    ]
+   }
+  },
+  "05-lakefront-self-storage": {
+   "insured": "Lakefront Self Storage",
+   "broker": "Westmere Insurance",
+   "contact": "Linda Baker, finance manager",
+   "losses_mentioned": [],
+   "industry": "self_storage",
+   "start_date": "2027-01-31",
+   "founded_year": 2012,
+   "stated_total": 4100000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Muskegon",
+     "state": "MI",
+     "insured_value": 4100000,
+     "year_built": 2013,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Lakefront Self Storage",
+    "issued_on": "2026-12-14",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "06-tolland-furniture": {
+   "insured": "Tolland Furniture",
+   "broker": "Pike and Lowe",
+   "contact": "Omar Haddad, finance manager",
+   "losses_mentioned": [],
+   "industry": "woodworking",
+   "start_date": "2027-02-10",
+   "founded_year": 1986,
+   "stated_total": 5500000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Hartford",
+     "state": "CT",
+     "insured_value": 5500000,
+     "year_built": 1988,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Tolland Furniture",
+    "issued_on": "2026-12-05",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "07-kessler-machine-shop": {
+   "insured": "Kessler Machine Shop",
+   "broker": "Orchard Risk",
+   "contact": "Beth Novak, finance manager",
+   "losses_mentioned": [],
+   "industry": "machine_shop",
+   "start_date": "2027-01-20",
+   "founded_year": 1979,
+   "stated_total": 6800000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Peoria",
+     "state": "IL",
+     "insured_value": 6800000,
+     "year_built": 1992,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Kessler Machine Shop",
+    "issued_on": "2026-08-14",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2024-09-02",
+      "kind": "Theft of tools",
+      "amount": 12750,
+      "open": false
+     }
+    ]
+   }
+  },
+  "08-ridgeway-foods": {
+   "insured": "Ridgeway Foods",
+   "broker": "Carrow Partners",
+   "contact": "Carl Quinn, finance manager",
+   "losses_mentioned": [],
+   "industry": "food_processing",
+   "start_date": "2027-03-15",
+   "founded_year": 1995,
+   "stated_total": 12800000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Louisville",
+     "state": "KY",
+     "insured_value": 7900000,
+     "year_built": 2000,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Lexington",
+     "state": "KY",
+     "insured_value": 4900000,
+     "year_built": 1997,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Ridgeway Foods",
+    "issued_on": "2026-12-08",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2022-03-08",
+      "kind": "Conveyor fire",
+      "amount": 311000,
+      "open": false
+     },
+     {
+      "date": "2023-07-29",
+      "kind": "Water damage",
+      "amount": 27400,
+      "open": false
+     },
+     {
+      "date": "2024-11-13",
+      "kind": "Delivery driver injury",
+      "amount": 54800,
+      "open": false
+     },
+     {
+      "date": "2025-10-02",
+      "kind": "Roof leak",
+      "amount": 19900,
+      "open": false
+     }
+    ]
+   }
+  },
+  "09-corbin-foam": {
+   "insured": "Corbin Foam Products",
+   "broker": "Orchard Risk",
+   "contact": "Nina Lowry, finance manager",
+   "losses_mentioned": [],
+   "industry": "foam_plastics",
+   "start_date": "2027-02-01",
+   "founded_year": 2001,
+   "stated_total": 3300000,
+   "claims_stated": null,
+   "locations": [
+    {
+     "name": "Evansville",
+     "state": "IN",
+     "insured_value": 3300000,
+     "year_built": 2002,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": null
+  },
+  "10-palm-reach-offices": {
+   "insured": "Palm Reach Offices",
+   "broker": "Westmere Insurance",
+   "contact": "Paul Franks, finance manager",
+   "losses_mentioned": [],
+   "industry": "office",
+   "start_date": "2027-02-20",
+   "founded_year": 2007,
+   "stated_total": 8600000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Tampa",
+     "state": "FL",
+     "insured_value": 8600000,
+     "year_built": 2008,
+     "construction": "fire_resistive",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Palm Reach Offices",
+    "issued_on": "2026-12-11",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "11-stanhope-paper": {
+   "insured": "Stanhope Paper Supply",
+   "broker": "Halden Brokerage",
+   "contact": "Ingrid Voss, finance manager",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-03-01",
+   "founded_year": 1990,
+   "stated_total": 8900000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Erie",
+     "state": "PA",
+     "insured_value": 4700000,
+     "year_built": 1996,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Youngstown",
+     "state": "OH",
+     "insured_value": 4200000,
+     "year_built": 2001,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Canton",
+     "state": "OH",
+     "insured_value": 2400000,
+     "year_built": 1999,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Stanhope Paper Supply",
+    "issued_on": "2026-12-03",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2025-05-17",
+      "kind": "Vehicle hit loading dock",
+      "amount": 33600,
+      "open": false
+     }
+    ]
+   }
+  },
+  "12-varley-logistics": {
+   "insured": "Varley Logistics",
+   "broker": "Orchard Risk",
+   "contact": "Theo Marsh, finance manager",
+   "losses_mentioned": [],
+   "industry": "scrap_recycling",
+   "start_date": "2027-02-05",
+   "founded_year": 2014,
+   "stated_total": 2900000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Gary",
+     "state": "IN",
+     "insured_value": 2900000,
+     "year_built": 2014,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Varley Logistics",
+    "issued_on": "2026-12-12",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "13-harlan-freight-second-broker": {
+   "insured": "Harlan Freight Warehousing",
+   "broker": "Orchard Risk",
+   "contact": "Dale Harlan, finance manager",
+   "losses_mentioned": [],
+   "industry": "warehouse",
+   "start_date": "2027-02-01",
+   "founded_year": 2009,
+   "stated_total": 6200000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Fort Wayne",
+     "state": "IN",
+     "insured_value": 3700000,
+     "year_built": 2010,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Muncie",
+     "state": "IN",
+     "insured_value": 2500000,
+     "year_built": 2001,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Harlan Freight Warehousing",
+    "issued_on": "2026-12-10",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2023-06-19",
+      "kind": "Forklift hit racking",
+      "amount": 18400,
+      "open": false
+     }
+    ]
+   }
+  },
+  "14-ashgrove-chambers": {
+   "insured": "Ashgrove Chambers",
+   "broker": "Carrow Partners",
+   "contact": "Alma Castell, finance manager",
+   "losses_mentioned": [],
+   "industry": "office",
+   "start_date": "2027-03-10",
+   "founded_year": 1983,
+   "stated_total": 4800000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Trenton",
+     "state": "NJ",
+     "insured_value": 4800000,
+     "year_built": 1948,
+     "construction": "joisted_masonry",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Ashgrove Chambers",
+    "issued_on": "2026-12-09",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "15-brightwater-dental-supply": {
+   "insured": "Brightwater Dental Supply",
+   "broker": "Westmere Insurance",
+   "contact": "Victor Osei, finance manager",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-02-12",
+   "founded_year": 2023,
+   "stated_total": 2200000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Madison",
+     "state": "WI",
+     "insured_value": 2200000,
+     "year_built": 2016,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Brightwater Dental Supply",
+    "issued_on": "2026-12-15",
+    "years_covered": 3,
+    "claims": []
+   }
+  },
+  "16-cedar-hollow-lodge": {
+   "insured": "Cedar Hollow Lodge",
+   "broker": "Pike and Lowe",
+   "contact": "Hannah Doyle, finance manager",
+   "losses_mentioned": [],
+   "industry": "hotel",
+   "start_date": "2027-04-15",
+   "founded_year": 1996,
+   "stated_total": 3900000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Lake George",
+     "state": "NY",
+     "insured_value": 3900000,
+     "year_built": 1996,
+     "construction": "frame",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Cedar Hollow Lodge",
+    "issued_on": "2026-12-04",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2023-02-04",
+      "kind": "Frozen pipe",
+      "amount": 22100,
+      "open": false
+     }
+    ]
+   }
+  },
+  "17-mercer-distribution": {
+   "insured": "Mercer Distribution",
+   "broker": "Halden Brokerage",
+   "contact": "Raj Menon, finance manager",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-03-20",
+   "founded_year": 2002,
+   "stated_total": 14300000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Rockford",
+     "state": "IL",
+     "insured_value": 14300000,
+     "year_built": 2004,
+     "construction": "non_combustible",
+     "sprinklered": false,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Mercer Distribution",
+    "issued_on": "2026-12-07",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2024-04-26",
+      "kind": "Wind damage to doors",
+      "amount": 15800,
+      "open": false
+     }
+    ]
+   }
+  },
+  "18-fenwick-office-park": {
+   "insured": "Fenwick Office Park",
+   "broker": "Carrow Partners",
+   "contact": "Elise Fenwick, finance manager",
+   "losses_mentioned": [],
+   "industry": "office",
+   "start_date": "2027-02-28",
+   "founded_year": 2000,
+   "stated_total": 10000000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Building A, Des Moines",
+     "state": "IA",
+     "insured_value": 3600000,
+     "year_built": 2001,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Building B, Des Moines",
+     "state": "IA",
+     "insured_value": 3400000,
+     "year_built": 2001,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Building C, Des Moines",
+     "state": "IA",
+     "insured_value": 3000000,
+     "year_built": 2003,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Fenwick Office Park",
+    "issued_on": "2026-12-13",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "19-locke-bakery-supply": {
+   "insured": "Locke and Daughters Bakery Supply",
+   "broker": "Orchard Risk",
+   "contact": "Sam Locke, finance manager",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-01-25",
+   "founded_year": 1988,
+   "stated_total": 5000000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Knoxville",
+     "state": "TN",
+     "insured_value": 5000000,
+     "year_built": 1998,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Locke and Daughters Bakery Supply",
+    "issued_on": "2026-09-29",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2022-12-24",
+      "kind": "Burst pipe",
+      "amount": 36900,
+      "open": false
+     }
+    ]
+   }
+  },
+  "20-oakline-print-finishing": {
+   "insured": "Oakline Print Finishing",
+   "broker": "Pike and Lowe",
+   "contact": "Yuki Tanaka, finance manager",
+   "losses_mentioned": [],
+   "industry": "printing",
+   "start_date": "2027-02-18",
+   "founded_year": 2010,
+   "stated_total": 3100000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "St Paul",
+     "state": "MN",
+     "insured_value": 1900000,
+     "year_built": 2009,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Duluth",
+     "state": "MN",
+     "insured_value": 1200000,
+     "year_built": null,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Oakline Print Finishing",
+    "issued_on": "2026-12-16",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "21-ashdown-showrooms": {
+   "insured": "Ashdown Showrooms",
+   "broker": "Carrow Partners",
+   "contact": "Grace Tillman, owner",
+   "losses_mentioned": [],
+   "industry": "retail",
+   "start_date": "2027-03-01",
+   "founded_year": 2005,
+   "stated_total": 6200000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "High Street, Columbus",
+     "state": "OH",
+     "insured_value": 6200000,
+     "year_built": 2006,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Ashdown Showrooms",
+    "issued_on": "2026-12-15",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "22-tillman-row": {
+   "insured": "Tillman Row LLC",
+   "broker": "Westmere Insurance",
+   "contact": "Grace Tillman, owner",
+   "losses_mentioned": [],
+   "industry": "warehouse",
+   "start_date": "2027-03-01",
+   "founded_year": 2005,
+   "stated_total": 5900000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Rear of High Street, Columbus",
+     "state": "OH",
+     "insured_value": 5900000,
+     "year_built": 2006,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Tillman Row LLC",
+    "issued_on": "2026-12-15",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "23-harlan-frt-whse": {
+   "insured": "Harlan Frt. & Whse. Co.",
+   "broker": "Westmere Insurance",
+   "contact": "Dale Harlan, president",
+   "losses_mentioned": [],
+   "industry": "warehouse",
+   "start_date": "2027-02-01",
+   "founded_year": 2009,
+   "stated_total": 6200000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Ft. Wayne",
+     "state": "IN",
+     "insured_value": 3700000,
+     "year_built": 2010,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    },
+    {
+     "name": "Muncie",
+     "state": "IN",
+     "insured_value": 2500000,
+     "year_built": 2001,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Harlan Frt. & Whse. Co.",
+    "issued_on": "2026-12-10",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2023-06-19",
+      "kind": "Forklift hit racking",
+      "amount": 18400,
+      "open": false
+     }
+    ]
+   }
+  },
+  "24-pemberton-office-suites": {
+   "insured": "Pemberton Office Suites",
+   "broker": "Halden Brokerage",
+   "contact": "Ruth Adeyemi, operations manager",
+   "losses_mentioned": [],
+   "industry": "office",
+   "start_date": "2027-02-15",
+   "founded_year": 2008,
+   "stated_total": 7400000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Harrisburg",
+     "state": "PA",
+     "insured_value": 7400000,
+     "year_built": 2009,
+     "construction": "fire_resistive",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Pemberton Office Supplies",
+    "issued_on": "2026-12-11",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "25-dunmore-toys": {
+   "insured": "Dunmore Toy Distribution",
+   "broker": "Pike and Lowe",
+   "contact": "Neil Dunmore, director",
+   "losses_mentioned": [
+    {
+     "year": 2023,
+     "amount": 290000
+    }
+   ],
+   "industry": "wholesale",
+   "start_date": "2027-02-20",
+   "founded_year": 1999,
+   "stated_total": 5600000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Allentown",
+     "state": "PA",
+     "insured_value": 5600000,
+     "year_built": 2003,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Dunmore Toy Distribution",
+    "issued_on": "2026-12-09",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "26-quillby-event-supplies": {
+   "insured": "Quillby Event Supplies",
+   "broker": "Orchard Risk",
+   "contact": "Tess Quillby, director",
+   "losses_mentioned": [],
+   "industry": "explosives",
+   "start_date": "2027-04-01",
+   "founded_year": 2011,
+   "stated_total": 2800000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Lansing",
+     "state": "MI",
+     "insured_value": 2800000,
+     "year_built": 2012,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Quillby Event Supplies",
+    "issued_on": "2026-12-14",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "27-corvane-kitchens": {
+   "insured": "Corvane Kitchens",
+   "broker": "Halden Brokerage",
+   "contact": "Imran Sayeed, director",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-03-10",
+   "founded_year": 2010,
+   "stated_total": 5500000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Unit 4, Foundry Road, Akron",
+     "state": "OH",
+     "insured_value": 5500000,
+     "year_built": 2011,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Corvane Kitchens",
+    "issued_on": "2026-12-10",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "28-brayholt-fittings": {
+   "insured": "Brayholt Fittings Inc",
+   "broker": "Orchard Risk",
+   "contact": "Lena Corvane, secretary",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-03-10",
+   "founded_year": 2010,
+   "stated_total": 5200000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Unit 5, Foundry Road, Akron",
+     "state": "OH",
+     "insured_value": 5200000,
+     "year_built": 2011,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Brayholt Fittings Inc",
+    "issued_on": "2026-12-10",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "29-lakeshore-storage-partners": {
+   "insured": "Lakeshore Storage Partners LP",
+   "broker": "Carrow Partners",
+   "contact": "Joan Pratt, partner",
+   "losses_mentioned": [],
+   "industry": "self_storage",
+   "start_date": "2027-01-31",
+   "founded_year": 2012,
+   "stated_total": 4000000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Muskegon",
+     "state": "MI",
+     "insured_value": 4000000,
+     "year_built": 2013,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Lakeshore Storage Partners LP",
+    "issued_on": "2026-12-14",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "30-marlow-print-group": {
+   "insured": "Marlow Print Group",
+   "broker": "Pike and Lowe",
+   "contact": "Sean Marlow, owner",
+   "losses_mentioned": [],
+   "industry": "printing",
+   "start_date": "2027-02-25",
+   "founded_year": 2006,
+   "stated_total": 3800000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Rochester",
+     "state": "NY",
+     "insured_value": 3800000,
+     "year_built": 2004,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Marlow Print and Post",
+    "issued_on": "2026-12-08",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "31-hollin-serviced-offices": {
+   "insured": "Hollin Serviced Offices",
+   "broker": "Westmere Insurance",
+   "contact": "Priya Hollin, director",
+   "losses_mentioned": [
+    {
+     "year": 2024,
+     "amount": null
+    }
+   ],
+   "industry": "office",
+   "start_date": "2027-03-05",
+   "founded_year": 2015,
+   "stated_total": 4600000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "New Haven",
+     "state": "CT",
+     "insured_value": 4600000,
+     "year_built": 2002,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Hollin Serviced Offices",
+    "issued_on": "2026-12-12",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "32-softrest-seating": {
+   "insured": "Softrest Seating",
+   "broker": "Carrow Partners",
+   "contact": "Ed Larkin, manager",
+   "losses_mentioned": [],
+   "industry": "foam_plastics",
+   "start_date": "2027-03-01",
+   "founded_year": 2013,
+   "stated_total": 3100000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Louisville",
+     "state": "KY",
+     "insured_value": 3100000,
+     "year_built": 2014,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Softrest Seating",
+    "issued_on": "2026-12-15",
+    "years_covered": 5,
+    "claims": []
+   }
+  },
+  "33-harlan-dental": {
+   "insured": "Harlan Dental Group",
+   "broker": "Orchard Risk",
+   "contact": "Mia Harlan, practice manager",
+   "losses_mentioned": [
+    {
+     "year": 2024,
+     "amount": 27000
+    }
+   ],
+   "industry": "office",
+   "start_date": "2027-02-01",
+   "founded_year": 2003,
+   "stated_total": 2100000,
+   "claims_stated": 1,
+   "locations": [
+    {
+     "name": "Fort Wayne",
+     "state": "IN",
+     "insured_value": 2100000,
+     "year_built": 2005,
+     "construction": "masonry_nc",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Harlan Dental Group",
+    "issued_on": "2026-12-11",
+    "years_covered": 5,
+    "claims": [
+     {
+      "date": "2024-05-22",
+      "kind": "Hail damage to roof",
+      "amount": 27000,
+      "open": false
+     }
+    ]
+   }
+  },
+  "34-madison-map-company": {
+   "insured": "Madison Map Company",
+   "broker": "Halden Brokerage",
+   "contact": "Oscar Lind, director",
+   "losses_mentioned": [],
+   "industry": "wholesale",
+   "start_date": "2027-02-12",
+   "founded_year": 2011,
+   "stated_total": 2600000,
+   "claims_stated": 0,
+   "locations": [
+    {
+     "name": "Madison",
+     "state": "WI",
+     "insured_value": 2600000,
+     "year_built": 2016,
+     "construction": "non_combustible",
+     "sprinklered": true,
+     "rewired_year": null
+    }
+   ],
+   "claims_history": {
+    "insured": "Madison Map Company",
+    "issued_on": "2026-12-15",
+    "years_covered": 5,
+    "claims": []
+   }
+  }
+ }
+}

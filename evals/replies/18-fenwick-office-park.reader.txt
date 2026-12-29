@@ -1,0 +1,46 @@
+{
+  "insured": {"value": "Fenwick Office Park", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Carrow Partners", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Elise Fenwick, finance manager", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "office", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-02-28", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2000", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 10000000, "doc": "schedule.xlsx", "line": 4},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Building A, Des Moines", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "IA", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 3600000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2001, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Building B, Des Moines", "doc": "schedule.xlsx", "line": 2},
+      "state": {"value": "IA", "doc": "schedule.xlsx", "line": 2},
+      "insured_value": {"value": 3400000, "doc": "schedule.xlsx", "line": 2},
+      "year_built": {"value": 2001, "doc": "schedule.xlsx", "line": 2},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 2},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 2},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Building C, Des Moines", "doc": "schedule.xlsx", "line": 3},
+      "state": {"value": "IA", "doc": "schedule.xlsx", "line": 3},
+      "insured_value": {"value": 3000000, "doc": "schedule.xlsx", "line": 3},
+      "year_built": {"value": 2003, "doc": "schedule.xlsx", "line": 3},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 3},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 3},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Fenwick Office Park", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-12-13", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  },
+  "losses_mentioned": []
+}

@@ -1,0 +1,1 @@
+{"industry":{"value":"office","doc":"application.pdf","line":4},"concerns":[{"what":"The schedule does not provide the date the building was last rewired.","why":"An underwriter would want the electrical system’s age and maintenance history because outdated wiring can increase fire risk.","serious":false,"doc":"schedule.xlsx","line":1}],"orders_found":[]}

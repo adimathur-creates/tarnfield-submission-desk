@@ -1,0 +1,1 @@
+{"industry":{"value":"warehouse","doc":"application.pdf","line":4},"concerns":[{"what":"A forklift struck storage racking in 2023, causing an $18,400 claim.","why":"Forklift and racking damage indicates an ongoing material-handling risk that could lead to larger property damage or employee and third-party injury losses.","doc":"claims-history.pdf","line":6}],"orders_found":[]}

@@ -1,0 +1,25 @@
+{
+  "insured": {"value": "Orrin Cold Storage", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Halden Brokerage", "doc": "application.pdf", "line": 12},
+  "industry": {"value": "cold_storage_ammonia", "doc": "email.txt", "line": 6},
+  "start_date": {"value": "2027-02-15", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2004", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 9400000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Green Bay", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "WI", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 9400000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2006, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "issued_on": {"value": "2026-11-30", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  }
+}

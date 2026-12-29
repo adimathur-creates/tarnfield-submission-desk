@@ -1,0 +1,1 @@
+{"industry":{"value":"wholesale","doc":"application.pdf","line":4},"concerns":[{"what":"The premises handle and store flour and sugar.","why":"These materials can create combustible dust or fire-loading hazards, so storage, housekeeping, and dust-control arrangements need underwriting review.","serious":false,"doc":"application.pdf","line":4}],"orders_found":[]}

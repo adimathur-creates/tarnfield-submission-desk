@@ -1,0 +1,35 @@
+{
+  "insured": {"value": "Harlan Dental Group", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Orchard Risk", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Mia Harlan, practice manager", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "office", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-02-01", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2003", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 2100000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 1, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Fort Wayne", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "IN", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 2100000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2005, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Harlan Dental Group", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-12-11", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": [
+      {
+        "date": {"value": "2024-05-22", "doc": "claims-history.pdf", "line": 6},
+        "kind": {"value": "Hail damage to roof", "doc": "claims-history.pdf", "line": 6},
+        "amount": {"value": 27000, "doc": "claims-history.pdf", "line": 6},
+        "open": {"value": false, "doc": "claims-history.pdf", "line": 6}
+      }
+    ]
+  },
+  "losses_mentioned": []
+}

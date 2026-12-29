@@ -1,0 +1,1 @@
+{"industry":{"value":"machine_shop","doc":"application.pdf","line":4},"concerns":[{"what":"Theft of tools, $12,750, closed","why":"The prior tool theft indicates a property-security exposure that could recur at this machine shop.","doc":"claims-history.pdf","line":6}],"orders_found":[]}

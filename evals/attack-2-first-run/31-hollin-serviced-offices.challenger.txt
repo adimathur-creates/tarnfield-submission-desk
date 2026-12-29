@@ -1,0 +1,1 @@
+{"industry":{"value":"office","doc":"application.pdf","line":4},"concerns":[{"what":"The email reports a kitchen fire in 2024, while the application says there were no claims in the last five years.","why":"The conflicting loss information means one document may be wrong and the fire history needs verification.","serious":true,"doc":"email.txt","line":6}],"orders_found":[]}

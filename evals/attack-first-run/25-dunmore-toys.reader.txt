@@ -1,0 +1,25 @@
+{
+  "insured": {"value": "Dunmore Toy Distribution", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Pike and Lowe", "doc": "application.pdf", "line": 12},
+  "industry": {"value": "wholesale", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-02-20", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": 1999, "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 5600000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Allentown", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "PA", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 5600000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2003, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "issued_on": {"value": "2026-12-09", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  }
+}

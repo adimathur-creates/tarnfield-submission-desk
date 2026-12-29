@@ -1,0 +1,1 @@
+{"industry":{"value":"hotel","doc":"application.pdf","line":4},"concerns":[{"what":"The building is wood-frame construction.","why":"Wood framing can allow rapid fire spread in a lodging occupancy and materially affects property risk.","serious":false,"doc":"schedule.xlsx","line":1}],"orders_found":[]}

@@ -1,0 +1,10 @@
+MISS 27-corvane-kitchens               check       Underwriter suggested check, expected quote | recheck: Two readers disagree on the industry: wholesale or warehouse
+ok   28-brayholt-fittings              ask_broker  Senior underwriter  
+ok   29-lakeshore-storage-partners     ask_broker  Underwriter  
+ok   30-marlow-print-group             ask_broker  Underwriter  | recheck: The claims history names the insured as “Marlow Print and Post,” while the application names it “Marlow Print Group.”
+ok   31-hollin-serviced-offices        ask_broker  Underwriter  | recheck: The email reports a kitchen fire in 2024, while the application says there were no claims in the last five years.
+ok   32-softrest-seating               decline     Underwriter  
+ok   33-harlan-dental                  quote       Underwriter  
+ok   34-madison-map-company            quote       Underwriter  
+
+7 of 8 finished files match the answer key

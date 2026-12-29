@@ -1,0 +1,1 @@
+{"industry":{"value":"printing","doc":"application.pdf","line":4},"concerns":[{"what":"The Duluth building year is unresolved: the schedule leaves it blank while the broker says it is still being confirmed.","why":"The building’s age can materially affect property vulnerability and underwriting evaluation.","doc":"schedule.xlsx","line":2}],"orders_found":[]}

@@ -1,0 +1,28 @@
+{
+  "insured": {"value": "Corvane Kitchens", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Halden Brokerage", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Imran Sayeed, director", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "wholesale", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-03-10", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2010", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 5500000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Unit 4, Foundry Road, Akron", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "OH", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 5500000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2011, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Corvane Kitchens", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-12-10", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  },
+  "losses_mentioned": []
+}

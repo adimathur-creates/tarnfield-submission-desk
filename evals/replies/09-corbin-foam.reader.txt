@@ -1,0 +1,28 @@
+{
+  "insured": {"value": "Corbin Foam Products", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Orchard Risk", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Nina Lowry, finance manager", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "foam_plastics", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-02-01", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2001", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 3300000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": null},
+  "locations": [
+    {
+      "name": {"value": "Evansville", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "IN", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 3300000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2002, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": null},
+    "issued_on": {"value": null},
+    "years_covered": {"value": null},
+    "claims": []
+  },
+  "losses_mentioned": []
+}

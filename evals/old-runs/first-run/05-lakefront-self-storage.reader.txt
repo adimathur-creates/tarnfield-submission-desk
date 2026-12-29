@@ -1,0 +1,25 @@
+{
+  "insured": {"value": "Lakefront Self Storage", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Westmere Insurance", "doc": "application.pdf", "line": 12},
+  "industry": {"value": "self_storage", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-01-31", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "2012", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 4100000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 0, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Muskegon", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "MI", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 4100000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 2013, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "non_combustible", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "issued_on": {"value": "2026-12-14", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": []
+  }
+}

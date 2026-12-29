@@ -1,0 +1,35 @@
+{
+  "insured": {"value": "Locke and Daughters Bakery Supply", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Orchard Risk", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Sam Locke, finance manager", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "wholesale", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-01-25", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "1988", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 5000000, "doc": "schedule.xlsx", "line": 2},
+  "claims_stated": {"value": 1, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Knoxville", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "TN", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 5000000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": 1998, "doc": "schedule.xlsx", "line": 1},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Locke and Daughters Bakery Supply", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-09-29", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": [
+      {
+        "date": {"value": "2022-12-24", "doc": "claims-history.pdf", "line": 6},
+        "kind": {"value": "Burst pipe", "doc": "claims-history.pdf", "line": 6},
+        "amount": {"value": 36900, "doc": "claims-history.pdf", "line": 6},
+        "open": {"value": false, "doc": "claims-history.pdf", "line": 6}
+      }
+    ]
+  },
+  "losses_mentioned": []
+}

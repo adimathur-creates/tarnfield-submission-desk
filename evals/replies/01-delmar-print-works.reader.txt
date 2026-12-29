@@ -1,0 +1,53 @@
+{
+  "insured": {"value": "Delmar Print Works", "doc": "application.pdf", "line": 3},
+  "broker": {"value": "Halden Brokerage", "doc": "application.pdf", "line": 12},
+  "contact": {"value": "Maria Reyes, finance manager", "doc": "application.pdf", "line": 14},
+  "industry": {"value": "printing", "doc": "application.pdf", "line": 4},
+  "start_date": {"value": "2027-03-01", "doc": "application.pdf", "line": 8},
+  "founded_year": {"value": "1998", "doc": "application.pdf", "line": 5},
+  "stated_total": {"value": 18400000, "doc": "schedule.xlsx", "line": 4},
+  "claims_stated": {"value": 1, "doc": "application.pdf", "line": 11},
+  "locations": [
+    {
+      "name": {"value": "Dayton", "doc": "schedule.xlsx", "line": 1},
+      "state": {"value": "OH", "doc": "schedule.xlsx", "line": 1},
+      "insured_value": {"value": 7200000, "doc": "schedule.xlsx", "line": 1},
+      "year_built": {"value": null},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 1},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 1},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Toledo", "doc": "schedule.xlsx", "line": 2},
+      "state": {"value": "OH", "doc": "schedule.xlsx", "line": 2},
+      "insured_value": {"value": 6100000, "doc": "schedule.xlsx", "line": 2},
+      "year_built": {"value": 1994, "doc": "schedule.xlsx", "line": 2},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 2},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 2},
+      "rewired_year": {"value": null}
+    },
+    {
+      "name": {"value": "Akron", "doc": "schedule.xlsx", "line": 3},
+      "state": {"value": "OH", "doc": "schedule.xlsx", "line": 3},
+      "insured_value": {"value": 5100000, "doc": "schedule.xlsx", "line": 3},
+      "year_built": {"value": 2003, "doc": "schedule.xlsx", "line": 3},
+      "construction": {"value": "masonry_nc", "doc": "schedule.xlsx", "line": 3},
+      "sprinklered": {"value": true, "doc": "schedule.xlsx", "line": 3},
+      "rewired_year": {"value": null}
+    }
+  ],
+  "claims_history": {
+    "insured": {"value": "Delmar Print Works", "doc": "claims-history.pdf", "line": 2},
+    "issued_on": {"value": "2026-12-02", "doc": "claims-history.pdf", "line": 3},
+    "years_covered": {"value": 5, "doc": "claims-history.pdf", "line": 4},
+    "claims": [
+      {
+        "date": {"value": "2024-02-11", "doc": "claims-history.pdf", "line": 6},
+        "kind": {"value": "Water damage", "doc": "claims-history.pdf", "line": 6},
+        "amount": {"value": 41200, "doc": "claims-history.pdf", "line": 6},
+        "open": {"value": false, "doc": "claims-history.pdf", "line": 6}
+      }
+    ]
+  },
+  "losses_mentioned": []
+}

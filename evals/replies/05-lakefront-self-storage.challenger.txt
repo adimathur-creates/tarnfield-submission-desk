@@ -1,0 +1,1 @@
+{"industry":{"value":"self_storage","doc":"application.pdf","line":4},"concerns":[{"what":"The schedule does not state when the electrical system was last rewired.","why":"An unknown electrical update history leaves a potentially material source of fire risk unassessed.","serious":false,"doc":"schedule.xlsx","line":1}],"orders_found":[]}
